@@ -127,7 +127,7 @@ I like to design tools that **first make my own life easier**, then open them up
 ```yaml
 contact:
   twitter:  Shadow7Ash
-  telegram: "@Shadow7Ash"
+  telegram: @Shadow7Ash
   email:    akash.kommandala23@gmail.com
 ```
 
