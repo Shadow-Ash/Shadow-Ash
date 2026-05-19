@@ -28,30 +28,26 @@
 └─────────────────────────────────────────────┘
 ```
 
-- I build **production-level Web3 dApps** that go from idea → architecture → deployment with real users in mind.[cite:1][cite:5]  
-- I care about **clean protocol design, predictable UX, and shipping fast without breaking trust.**  
-- Current focus: evidence-backed bounties, on-chain subscriptions, and systems that quietly automate my life.[cite:1][cite:2]  
-
 ---
 
-## 🛰️ Systems I’m Crafting
+## 🛰️ Flagship Universes I’m Building
 
 ### 🧭 Proof Layer – Real-world Bounty Flows (Simplified)
 
-A lightweight **bounty + proof layer** that lets people lock value on-chain and reward others for verifying what’s happening in the real world.[cite:1][cite:5]
+A lightweight **bounty + proof layer** that lets people lock value on-chain and reward others for verifying what’s happening in the real world.
 
 - Ask a question, attach a location, lock a reward.  
 - Locals respond with **photos, notes, and GPS** → get paid trustlessly.  
-- Built with **Next.js, maps, and EVM-compatible testnets**, focused on reliability and clarity.[cite:1][cite:5]  
+- Built with **Next.js, maps, and EVM-compatible testnets**, focused on reliability and clarity.
 
 ---
 
 ### ⚙️ PayLoop – On-Chain Subscriptions on Stellar
 
-**PayLoop** is my **automatic payment / subscription engine on Stellar**, designed to feel simple for users and powerful for developers.[cite:2]
+**PayLoop** is my **automatic payment / subscription engine on Stellar**, designed to feel simple for users and powerful for developers.
 
-- Approval flows, wallet + USDC integration, and core policy logic are implemented.[cite:2]  
-- Next steps: **indexer, relayer, backend APIs, and x402-based subscription loops**.[cite:2]  
+- Approval flows, wallet + USDC integration, and core policy logic are implemented.
+- Next steps: **indexer, relayer, backend APIs, and x402-based subscription loops**.
 - Goal: make recurring payments **transparent, programmable, and safe** for real products.  
 
 ---
@@ -68,8 +64,8 @@ A lightweight **bounty + proof layer** that lets people lock value on-chain and 
 ### Skill Tree
 
 - 🧩 **Protocol Design** – bounties, subscriptions, and recurring payment flows that actually map to real-world usage.  
-- 🌐 **Full-stack Web3** – from **contracts** to **Next.js frontends** to **databases and infra**.[cite:1][cite:2]  
-- 🛡️ **Security & UX** – env safety, webhook sanity, hardware wallet flows that feel normal, not scary.[cite:2][cite:4]  
+- 🌐 **Full-stack Web3** – from **contracts** to **Next.js frontends** to **databases and infra**. 
+- 🛡️ **Security & UX** – env safety, webhook sanity, hardware wallet flows that feel normal, not scary.  
 
 ---
 
@@ -103,10 +99,10 @@ I like to design tools that **first make my own life easier**, then open them up
 
 ---
 
-## 🌀 What I Enjoy Building
+## 🌀 Things I Love Building
 
-- **Bounty / proof systems** – where **verified reality** has direct on-chain value.[cite:1][cite:5]  
-- **Subscription and payment rails** – clean abstractions that hide protocol complexity but stay auditable.[cite:2]  
+- **Bounty / proof systems** – where **verified reality** has direct on-chain value.  
+- **Subscription and payment rails** – clean abstractions that hide protocol complexity but stay auditable. 
 - **Developer tooling and infra glue** – indexers, relayers, API layers that quietly keep everything running.  
 
 ---
@@ -119,23 +115,22 @@ I like to design tools that **first make my own life easier**, then open them up
    - I can help you **design the on-chain architecture, model incentives, and define a realistic roadmap.**  
 
 2. **Protocol / wallet team.**  
-   - I can build **showcase dApps, demos, and educational flows** that demonstrate what your stack can actually do.[cite:4]  
+   - I can build **showcase dApps, demos, and educational flows** that demonstrate what your stack can actually do.  
 
 3. **Hacker exploring experiments.**  
    - Bring your **“this is probably impossible but…”** and we can reason it into something testable.  
 
 ---
 
-## 📨 Contact & Collaboration
+## 📨 Need any help ? 😉 Then Summon Me!
 
 ```yaml
 contact:
   twitter:  Shadow7Ash
   telegram: "@Shadow7Ash"
   email:    akash.kommandala23@gmail.com
-  note:     "Need any help ? 😉"
 ```
 
-> For collaborations, ideas, or reviews of your Web3 architecture, just send a short context message – I respond fastest to **clear problem statements**.  
+> If you made it this far, you probably care about the same things I do, Please Feel free to DM me!  
 
 ---
