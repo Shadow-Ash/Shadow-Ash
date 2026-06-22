@@ -20,11 +20,11 @@
 
 ```ansi
 ┌─────────────────────────────────────────────┐
-│  NAME      :  Akash Kommandala             │
-│  ALIAS     :  Shadow Ash                   │
-│  ROLE      :  Full-stack Blockchain Dev    │
-│  ALIGNMENT :  Real-world x On-chain        │
-│  LOCATION  :  Mumbai, India                │
+│  NAME      :  Akash Kommandala              │
+│  ALIAS     :  Shadow Ash                    │
+│  ROLE      :  Full-stack Blockchain Dev     │
+│  ALIGNMENT :  Real-world x On-chain         │
+│  LOCATION  :  Mumbai, India                 │
 └─────────────────────────────────────────────┘
 ```
 
