@@ -128,9 +128,9 @@ I like to design tools that **first make my own life easier**, then open them up
 contact:
   email:    akash.kommandala23@gmail.com
   telegram: @Shadow7Ash
-  twitter:  Shadow7Ash
+  twitter:  @Shadow7Ash
   LinkedIn: https://www.linkedin.com/in/aakash-kommandala
-  discord: @Shadow7Ash
+  discord:  @Shadow7Ash
 ```
 
 <p align="center">
