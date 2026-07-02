@@ -32,7 +32,7 @@
 
 ## 🛰️ Flagship Universes I’m Building
 
-### 🧭 Proof Layer – Real-world Bounty Flows (Simplified)
+### [🧭 Pager – Real-world Bounty Flows](https://github.com/Shadow-Ash/pager)
 
 A lightweight **bounty + proof layer** that lets people lock value on-chain and reward others for verifying what’s happening in the real world.
 
@@ -42,7 +42,7 @@ A lightweight **bounty + proof layer** that lets people lock value on-chain and 
 
 ---
 
-### ⚙️ PayLoop – On-Chain Subscriptions on Stellar
+### [⚙️ PayLoop – On-Chain Subscriptions on Stellar](https://github.com/Shadow-Ash/PayLoop)
 
 **PayLoop** is my **automatic payment / subscription engine on Stellar**, designed to feel simple for users and powerful for developers.
 
