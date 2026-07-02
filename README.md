@@ -126,10 +126,27 @@ I like to design tools that **first make my own life easier**, then open them up
 
 ```yaml
 contact:
-  twitter:  Shadow7Ash
-  telegram: @Shadow7Ash
   email:    akash.kommandala23@gmail.com
+  telegram: @Shadow7Ash
+  twitter:  Shadow7Ash
+  LinkedIn: https://www.linkedin.com/in/aakash-kommandala
+  discord: @Shadow7Ash
 ```
+
+<p align="center">
+  <a href="https://x.com/Shadow7Ash">
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
+  </a>
+  <a href="https://t.me/Shadow7Ash">
+    <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
+  </a>
+  <a href="mailto:akash.kommandala23@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/aakash-kommandala">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
 
 > If you made it this far, you probably care about the same things I do, Please Feel free to DM me!  
 
