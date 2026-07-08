@@ -135,6 +135,8 @@ contact:
 
 > If you made it this far, you probably care about the same things I do, Please Feel free to DM me!  
 
+---
+
 <p align="center">
   <a href="https://x.com/Shadow7Ash">
     <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
@@ -149,5 +151,3 @@ contact:
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>
-
----
