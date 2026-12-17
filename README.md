@@ -70,6 +70,7 @@ A lightweight **bounty + proof layer** that lets people lock value on-chain and 
 
 ```yaml
 contact:
+  portfolio: ShadowAsh.me
   email:    akash.kommandala23@gmail.com
   telegram: @Shadow7Ash
   twitter:  @Shadow7Ash
